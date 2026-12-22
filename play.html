@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Justin Park | Play</title>
+  <meta name="description" content="Justin Park's fun side: relatable content, restaurant rankings and Timberwolves takes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Leaflet: the free map library (uses OpenStreetMap, no API key needed) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="play">
+
+  <header class="topbar">
+    <div class="wrap">
+      <nav class="nav" aria-label="Main">
+        <a class="brand" href="play.html">Justin Park</a>
+        <div class="nav-right">
+          <ul class="nav-links">
+            <li><a href="#content">Content</a></li>
+            <li><a href="#food">Food</a></li>
+            <li><a href="#wolves">Wolves</a></li>
+          </ul>
+          <div class="switch" role="group" aria-label="Switch between Work and Play">
+            <a href="index.html">Work</a>
+            <a class="active" href="play.html" aria-current="page">Play</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="kicker">The fun side</p>
+        <h1>Off the clock.</h1>
+        <p class="lede">Relatable videos, a ranked list of places worth eating, and a lot of opinions about the Timberwolves. The serious stuff lives on the <a href="index.html">Work</a> side.</p>
+      </div>
+    </section>
+    <div class="lane" aria-hidden="true"></div>
+
+    <!-- CONTENT: edit the link in each card's button. Replace "#" with your real URL. -->
+    <section class="section" id="content">
+      <div class="wrap">
+        <h2>Content</h2>
+        <p class="sub">Short, relatable humor on TikTok and Instagram, and longer vlogs on YouTube.</p>
+        <div class="play-cards">
+          <div class="play-card">
+            <h3>TikTok</h3>
+            <p>Quick, relatable comedy. <span class="todo">Add: one line about your best-known video</span></p>
+            <a class="btn primary" href="https://www.tiktok.com/@parkavision">@parkavision</a>
+          </div>
+          <div class="play-card">
+            <h3>Instagram</h3>
+            <p>Reels and the same energy. <span class="todo">Add: your handle</span></p>
+            <a class="btn primary" href="#">Open Instagram</a>
+          </div>
+          <div class="play-card">
+            <h3>YouTube</h3>
+            <p>Longer vlogs. <span class="todo">Add: channel name and a featured vlog</span></p>
+            <a class="btn primary" href="#">Watch vlogs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOD: the list and map are built from data/food.js by js/main.js -->
+    <section class="section alt" id="food">
+      <div class="wrap">
+        <h2>Food rankings</h2>
+        <p class="sub">My ranked list of places worth the trip. Click a row to find it on the map. These are sample entries until you add yours in <code>data/food.js</code>.</p>
+        <div class="food-layout">
+          <ol id="food-list" aria-label="Ranked restaurants"></ol>
+          <div id="map" role="region" aria-label="Map of ranked restaurants"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WOLVES -->
+    <section class="section" id="wolves">
+      <div class="wrap">
+        <h2>Timberwolves</h2>
+        <p class="sub">Favorite team, favorite player.</p>
+        <div class="wolves-banner">
+          <h3>Ant Edwards fan club, population: me</h3>
+          <p><span class="todo">Add: why Ant is your favorite player, in your own words</span></p>
+        </div>
+        <div class="wolves-grid">
+          <div class="play-card"><h3>My takes</h3><p><span class="todo">Add: 2-3 hot takes about the team</span></p></div>
+          <div class="play-card"><h3>Favorite Ant moments</h3><p><span class="todo">Add: your top 3 games or plays, with a link to each highlight</span></p></div>
+          <div class="play-card"><h3>This season</h3><p><span class="todo">Add: record, your prediction, or a live standings widget later</span></p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Justin Park · The fun side · <a href="index.html">Back to Work</a></div>
+  </footer>
+
+  <!-- Scripts go last. Order matters: Leaflet, then data, then our code. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="data/food.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
