@@ -242,3 +242,9 @@ footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; border-top:
   * { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 40px; align-items: center; }
+.portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); }
+@media (max-width: 760px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .portrait { max-width: 240px; order: -1; }
+}
