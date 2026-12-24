@@ -283,6 +283,24 @@
   <footer>
     <div class="wrap">Justin Park · Civil engineering, Carnegie Mellon University · Traffic and ITS</div>
   </footer>
-
+<script>
+    // Open a popup when a "More details" button is clicked.
+    document.querySelectorAll('[data-open]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.getElementById(btn.dataset.open).showModal();
+      });
+    });
+    // Close with the X button, or by clicking the dark area outside the popup.
+    // (The Esc key closes it automatically.)
+    document.querySelectorAll('dialog.pmodal').forEach(function (dlg) {
+      dlg.querySelector('[data-close]').addEventListener('click', function () { dlg.close(); });
+      dlg.addEventListener('click', function (e) {
+        var r = dlg.getBoundingClientRect();
+        var outside = e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        if (outside) dlg.close();
+      });
+    });
+  </script>
+  
 </body>
 </html>
