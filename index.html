@@ -59,102 +59,178 @@
     </section>
     <div class="lane" aria-hidden="true"></div>
 
-    <!-- PROJECTS: copy one <article class="project"> block to add another -->
+   <!-- PROJECTS: each card opens a popup (dialog) with more detail. -->
     <section class="section" id="projects">
       <div class="wrap">
         <h2>Projects</h2>
-        <p class="sub">Four pieces of work, from a team design project to a hands-on controller. Yellow notes mark details to replace with your own numbers and images.</p>
-
-        <article class="project">
-          <div class="body">
-            <h3>Multimodal zoo entrance design</h3>
-            <p>Capstone design project for a zoo entrance that serves people arriving by car, transit, bike and on foot. My team evaluated layout options on cost and on how well each one serves the surrounding community.</p>
-            <h4>What I did</h4>
-            <ul>
-              <li>Led the cost and community performance evaluation section of the final poster.</li>
-              <li><span class="todo">Add: your other tasks, such as site layout, circulation, parking or drawings</span></li>
-            </ul>
-            <h4>Result</h4>
-            <p><span class="todo">Add: the recommended design and 1-2 numbers, such as total cost or parking spaces</span></p>
-            <div class="fig"><span class="todo">Add: final poster image or site plan</span></div>
+        <p class="sub">Each card has the short version. Click "More details" for the full story.</p>
+ 
+        <!-- ===== Capstone ===== -->
+        <article class="pcard">
+          <div class="pcard-head">
+            <h3>Multimodal zoo entrance</h3>
+            <span class="pcard-tag">Capstone, CMU 12-401</span>
           </div>
-          <dl class="tb">
-            <div><dt>Type</dt><dd>Team capstone, 12-401</dd></div>
-            <div><dt>School</dt><dd>Carnegie Mellon University</dd></div>
-            <div><dt>Role</dt><dd>Cost and community evaluation</dd></div>
-            <div><dt>Tools</dt><dd><span class="todo">Add tools</span></dd></div>
-            <div><dt>Date</dt><dd>Fall 2026</dd></div>
+          <p class="pcard-line">Redesigning the Pittsburgh Zoo &amp; Aquarium entrance so people can arrive by bus, bike or on foot, not just by car.</p>
+          <dl class="pcard-facts">
+            <div><dt>My contribution</dt><dd>Calculated the monetary and environmental costs and helped produce the drawing plans.</dd></div>
+            <div><dt>What I learned</dt><dd>Transportation is always give and take. Moving cars off the main entrance helps, but it pushes about 190 to 270 trips a day onto a residential street, so the people who live there need a say.</dd></div>
           </dl>
+          <button class="pcard-open" type="button" data-open="m-capstone">More details</button>
         </article>
-
-        <article class="project">
-          <div class="body">
-            <h3>Reliability-aware dynamic bus transfer optimization</h3>
-            <p>A Smart Cities course project that asks whether riders can make better transfers when a plan reacts to real bus conditions instead of the printed schedule. We used Pittsburgh Regional Transit data and looked at two corridors, Oakland to Downtown and Squirrel Hill to Oakland.</p>
-            <h4>Approach</h4>
-            <ul>
-              <li>Baseline B0: schedule-only transfer plan.</li>
-              <li>B1: re-plan with real-time bus positions at departure.</li>
-              <li>B2: keep re-optimizing the plan as the trip continues.</li>
-            </ul>
-            <h4>Result</h4>
-            <p><span class="todo">Add: headline finding from your report, such as minutes saved</span></p>
-            <div class="fig"><span class="todo">Add: one chart or map from your report</span></div>
+ 
+        <!-- ===== Smart Cities ===== -->
+        <article class="pcard">
+          <div class="pcard-head">
+            <h3>Reliability-aware bus transfers</h3>
+            <span class="pcard-tag">Smart Cities course project</span>
           </div>
-          <dl class="tb">
-            <div><dt>Type</dt><dd>Course project, Smart Cities</dd></div>
-            <div><dt>Data</dt><dd>PRT schedule and bus data</dd></div>
-            <div><dt>Team</dt><dd>2 students</dd></div>
-            <div><dt>Tools</dt><dd><span class="todo">Add tools</span></dd></div>
-            <div><dt>Date</dt><dd>Fall 2026</dd></div>
+          <p class="pcard-line">A simulation of whether live bus info helps riders decide when to wait, transfer or hail a ride, on a Pittsburgh airport trip.</p>
+          <dl class="pcard-facts">
+            <div><dt>My contribution</dt><dd>Mostly the engineering side (data, routing and simulation), with some overlap on policy.</dd></div>
+            <div><dt>What I learned</dt><dd>Better alerts help, but the most effective fix for late buses is preventing the delays in the first place. In our model, buses meeting the on-time standard cut ride-hail spending about 35%.</dd></div>
           </dl>
+          <button class="pcard-open" type="button" data-open="m-smartcities">More details</button>
         </article>
-
-        <article class="project">
-          <div class="body">
-            <h3>Sensor-based traffic controller</h3>
-            <p>An automated traffic control system built with Arduino. It reads vehicle sensors and adjusts signal timing to keep traffic moving and cut the time vehicles spend idling, which lowers emissions.</p>
-            <h4>What I built</h4>
-            <ul>
-              <li>Sensor input and signal logic on an Arduino board.</li>
-              <li><span class="todo">Add: how detection works, the timing rules and what you measured</span></li>
-            </ul>
-            <h4>Result</h4>
-            <p><span class="todo">Add: before and after comparison, or a short description of the demo</span></p>
-            <div class="fig"><span class="todo">Add: photo or video of the prototype</span></div>
+ 
+        <!-- ===== Arduino ===== -->
+        <article class="pcard">
+          <div class="pcard-head">
+            <h3>Automated traffic control</h3>
+            <span class="pcard-tag">Course project</span>
           </div>
-          <dl class="tb">
-            <div><dt>Type</dt><dd>Course or personal project</dd></div>
-            <div><dt>Hardware</dt><dd>Arduino and sensors</dd></div>
-            <div><dt>Goal</dt><dd>Better flow, less idling</dd></div>
-            <div><dt>Tools</dt><dd><span class="todo">Add tools</span></dd></div>
-            <div><dt>Date</dt><dd><span class="todo">Add year</span></dd></div>
+          <p class="pcard-line">A sensor-based traffic signal controller built with circuits and an Arduino.</p>
+          <dl class="pcard-facts">
+            <div><dt>My contribution</dt><dd>Worked on the circuits and Arduino setup.</dd></div>
+            <div><dt>What I learned</dt><dd>Adaptive signals respond to real demand and beat a fixed timing pattern. This project was my first spark of interest in transportation.</dd></div>
           </dl>
+          <button class="pcard-open" type="button" data-open="m-arduino">More details</button>
         </article>
-
-        <article class="project">
-          <div class="body">
-            <h3>Traffic engineering internship at WSP</h3>
-            <p>I support traffic studies for projects in New York City. The work covers collecting and reducing field counts, checking how intersections operate and preparing drawings.</p>
-            <h4>What I do</h4>
-            <ul>
-              <li>Reduce turning movement count (TMC) and automatic traffic recorder (ATR) data into volumes for analysis.</li>
-              <li>Run level of service (LOS) analyses in Synchro.</li>
-              <li>Collect field data and prepare plans in AutoCAD and AutoTurn.</li>
-              <li><span class="todo">Add: one or two specific tasks you are allowed to describe</span></li>
-            </ul>
-            <p style="margin-top:14px;color:var(--muted);font-size:15px">Client names, project names and confidential details are left out on purpose.</p>
+ 
+        <!-- ===== WSP (no popup) ===== -->
+        <article class="pcard">
+          <div class="pcard-head">
+            <h3>Traffic engineering internship</h3>
+            <span class="pcard-tag">WSP, New York City</span>
           </div>
-          <dl class="tb">
-            <div><dt>Role</dt><dd>Traffic Engineering Intern</dd></div>
-            <div><dt>Firm</dt><dd>WSP, New York City</dd></div>
-            <div><dt>Tools</dt><dd>Synchro, AutoCAD, AutoTurn</dd></div>
-            <div><dt>Data</dt><dd>TMC and ATR counts</dd></div>
-            <div><dt>Dates</dt><dd><span class="todo">Add dates</span></dd></div>
+          <p class="pcard-line">Supporting traffic studies for projects in New York City.</p>
+          <dl class="pcard-facts">
+            <div><dt>What I do</dt><dd>Reduce turning movement count (TMC) and automatic traffic recorder (ATR) data, run level of service (LOS) analyses in Synchro, collect field data and prepare plans in AutoCAD and AutoTurn.</dd></div>
+            <div><dt>What I learned</dt><dd><span class="todo">Add: one thing the internship taught you</span></dd></div>
           </dl>
+          <p class="pcard-note">Client names, project names and confidential details are left out on purpose.</p>
         </article>
       </div>
     </section>
+ 
+    <!-- ===== Popups. Each id matches a data-open above. ===== -->
+    <dialog class="pmodal" id="m-capstone" aria-labelledby="m-capstone-t">
+      <button class="pmodal-x" type="button" data-close aria-label="Close">&times;</button>
+      <h3 id="m-capstone-t">Multimodal zoo entrance</h3>
+      <p class="pmodal-meta">Capstone design project, CMU 12-401, Fall 2026 · Preliminary design report</p>
+ 
+      <h4>The problem</h4>
+      <p>The Pittsburgh Zoo &amp; Aquarium entrance is built around arriving by car. About 3,121 residents live within half a mile of the gate in a straight line, but only 38 can walk there. Bus riders and cyclists have no continuous, separated route to the gate.</p>
+ 
+      <h4>The design</h4>
+      <ul>
+        <li>A step-free switchback ramp from Morningside, about 1,160 ft long at roughly a 1:15 slope (ADA compliant)</li>
+        <li>A two-way protected cycle track along the parking lot, with green conflict markings at the crossing</li>
+        <li>A new PRT Route 75 bus stop and a POGOH bikeshare station</li>
+        <li>A second vehicle entrance on Villanova Rd, coordinated with the parking team</li>
+      </ul>
+ 
+      <h4>Results (compared with doing nothing)</h4>
+      <table class="pmodal-table">
+        <tr><th>Metric</th><th>No-build</th><th>Design</th></tr>
+        <tr><td>Residents within a half-mile walk</td><td>38</td><td>625</td></tr>
+        <tr><td>Step-free route from Morningside</td><td>5,364 ft</td><td>1,160 ft (&minus;78%)</td></tr>
+        <tr><td>Residents within a 3-mile bike ride</td><td>35,631</td><td>39,986 (+12%)</td></tr>
+        <tr><td>Peak-hour arrivals, Baker St entrance</td><td>354 vehicles</td><td>290 vehicles (&minus;18%)</td></tr>
+      </table>
+      <p class="pmodal-small">Access figures measure potential access, not predicted mode shift. PA 8 stays at a volume-to-capacity ratio of 0.79 or less in the 2036 scenarios, with no added through lanes.</p>
+ 
+      <h4>My part</h4>
+      <ul>
+        <li><strong>Life-cycle cost:</strong> $2.39M capital cost and a $3.03M net present value over 30 years (3% discount rate), measured against a no-build baseline.</li>
+        <li><strong>Environmental cost:</strong> ramp embodied carbon fell from 52.7 to 47.2 t CO&#8322; (&minus;10.4%) by specifying concrete with 50% slag cement.</li>
+        <li>Helped create the drawing plans.</li>
+      </ul>
+ 
+      <h4>The trade-off</h4>
+      <p>Diverting cars to Villanova Rd cuts peak arrivals at the main entrance by 18%, but shifts roughly 190 to 270 daily trips onto that street. Residents there still need to be part of the conversation.</p>
+ 
+      <h4>Methods</h4>
+      <p>Weighted multi-criteria comparison of three alternatives against a no-build case, the Envision v3 sustainability framework, a climate hazard assessment, and a review of eight bike intersections in four cities.</p>
+ 
+      <h4>Future work</h4>
+      <ul>
+        <li>Geotechnical study to confirm the ramp slope is stable</li>
+        <li>Measured quantity takeoffs once drawings pass 90%, to update cost and carbon</li>
+        <li>Extend the carbon analysis beyond the ramp to sidewalks, bike facilities and other materials</li>
+        <li>Community outreach and confirmation of which agencies maintain each asset</li>
+      </ul>
+    </dialog>
+ 
+    <dialog class="pmodal" id="m-smartcities" aria-labelledby="m-smartcities-t">
+      <button class="pmodal-x" type="button" data-close aria-label="Close">&times;</button>
+      <h3 id="m-smartcities-t">Reliability-aware bus transfers</h3>
+      <p class="pmodal-meta">Smart Cities course project, CMU, Fall 2026</p>
+ 
+      <h4>The question</h4>
+      <p>Trip planners pick a route when you leave, but delays can break a transfer once you are underway. Compared with schedule-only and departure-time information, can continuously re-checking real-time data reduce missed deadlines and waiting, and at what ride-hail cost?</p>
+ 
+      <h4>Case study</h4>
+      <p>A rider takes the 61C from Squirrel Hill to Oakland, then transfers to the 28X Airport Flyer. We compared three policies: schedule only, real-time info at departure, and continuous re-checking.</p>
+ 
+      <h4>What the real data shows</h4>
+      <ul>
+        <li>Pittsburgh Regional Transit buses were below the 75% on-time standard for 23 straight months (63.3% on time system-wide, June 2025 to May 2026).</li>
+        <li>The 61C was the least reliable of 94 routes at 40.7% on time. The 28X was at 55.6%.</li>
+      </ul>
+ 
+      <h4>What the simulation shows</h4>
+      <p class="pmodal-small"><strong>Everything in this list is simulated.</strong> Detailed real-world data wasn't available to us, so we modeled 200,000 trips per scenario using PRT's real schedule and on-time rates plus stated assumptions about delays, fares and rider patience.</p>
+      <ul>
+        <li>Live info cut missed airport deadlines from about 5% to under 1%, and from 24% to under 1% for a rider who waits patiently, at the price of more ride-hail spending.</li>
+        <li>The tighter the transfer, the more live info matters.</li>
+        <li>If the 61C and 28X met the 75% on-time standard, simulated ride-hail spending would fall about 35%.</li>
+      </ul>
+ 
+      <h4>Policy angle</h4>
+      <ul>
+        <li>Recommend a change only when the chance of making the trip is high enough and the expected saving is worth it, and always show a backup.</li>
+        <li>Pair app alerts with stop displays and text options for riders without smartphones.</li>
+        <li>Fall back to the schedule when the data feed is stale or down.</li>
+      </ul>
+ 
+      <h4>My part</h4>
+      <p>Mostly the engineering side: data, routing and simulation, with some overlap on the policy work.</p>
+ 
+      <h4>Future work</h4>
+      <ul>
+        <li>Capture live GTFS-Realtime data and measure how accurate the predictions are</li>
+        <li>Request detailed vehicle data from PRT to replace the assumed delay patterns</li>
+        <li>Extend the analysis to the full 61A to 61D corridor</li>
+      </ul>
+    </dialog>
+ 
+    <dialog class="pmodal" id="m-arduino" aria-labelledby="m-arduino-t">
+      <button class="pmodal-x" type="button" data-close aria-label="Close">&times;</button>
+      <h3 id="m-arduino-t">Automated traffic control</h3>
+      <p class="pmodal-meta">Course project</p>
+ 
+      <h4>What it was</h4>
+      <p>A sensor-based traffic signal controller built with circuits and an Arduino, aimed at improving traffic flow and cutting the emissions from idling.</p>
+ 
+      <h4>My part</h4>
+      <p>Worked on the circuits and Arduino setup.</p>
+ 
+      <h4>What I took from it</h4>
+      <p>An adaptive signal responds to the traffic that is actually there, so it beats a fixed timing pattern. This was the project that first got me interested in transportation.</p>
+ 
+      <div class="fig"><span class="todo">Add: a photo or short video of the prototype</span></div>
+    </dialog>
     <div class="lane" aria-hidden="true"></div>
 
     <!-- SKILLS -->
