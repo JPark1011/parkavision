@@ -248,3 +248,55 @@ footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; border-top:
   .hero-grid { grid-template-columns: 1fr; }
   .portrait { max-width: 240px; order: -1; }
 }
+/* ---------- Project cards and popups (Work page) ---------- */
+.pcard {
+  background: var(--surface); border: 1px solid var(--line);
+  padding: 24px 28px; margin-bottom: 20px;
+}
+.pcard-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-bottom: 8px; }
+.pcard-head h3 { font-size: 22px; font-weight: 600; }
+.pcard-tag { font-family: var(--mono); font-size: 12px; letter-spacing: .04em; color: var(--muted); }
+.pcard-line { max-width: 62ch; margin-bottom: 14px; }
+.pcard-facts { margin: 0 0 16px; display: grid; gap: 12px; }
+.pcard-facts dt {
+  font-family: var(--mono); font-size: 12px; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--muted); margin-bottom: 2px;
+}
+.pcard-facts dd { margin: 0; max-width: 66ch; }
+.pcard-note { color: var(--muted); font-size: 15px; margin: 0; }
+.pcard-open {
+  font: inherit; font-weight: 500; cursor: pointer;
+  background: var(--accent); color: var(--accent-ink);
+  border: 0; padding: 9px 16px; border-radius: 4px;
+}
+.pcard-open:hover { filter: brightness(1.1); }
+.pcard-open:focus-visible, .pmodal-x:focus-visible { outline: 3px solid var(--lane); outline-offset: 2px; }
+ 
+.pmodal {
+  width: min(720px, calc(100vw - 32px)); max-height: calc(100vh - 48px);
+  padding: 28px 30px 30px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--surface); color: var(--ink); overflow-y: auto;
+}
+.pmodal::backdrop { background: rgba(8, 16, 28, .6); }
+.pmodal h3 { font-size: 26px; font-weight: 600; margin: 0 40px 4px 0; }
+.pmodal-meta { color: var(--muted); font-size: 15px; margin: 0 0 8px; }
+.pmodal h4 {
+  font-family: var(--mono); font-size: 12px; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--muted); margin: 22px 0 6px; font-weight: 500;
+}
+.pmodal p { margin: 0 0 10px; }
+.pmodal ul { margin: 0 0 10px; padding-left: 20px; }
+.pmodal li { margin-bottom: 4px; }
+.pmodal-small { font-size: 15px; color: var(--muted); }
+.pmodal-x {
+  position: absolute; top: 14px; right: 16px; font-size: 28px; line-height: 1;
+  background: none; border: 0; color: var(--muted); cursor: pointer; padding: 4px 8px;
+}
+.pmodal-x:hover { color: var(--ink); }
+.pmodal-table { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 15px; }
+.pmodal-table th, .pmodal-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+.pmodal-table th { font-weight: 600; color: var(--muted); font-size: 13px; }
+@media (max-width: 760px) {
+  .pcard { padding: 20px 18px; }
+  .pmodal { padding: 22px 18px 24px; }
+}
