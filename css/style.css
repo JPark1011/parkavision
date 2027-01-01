@@ -424,3 +424,4 @@ body:has(dialog[open]) { overflow: hidden; }
 
 .org-logo { height: 28px; width: auto; display: block; }
 .contact-row a { color: var(--accent, #0b5ea8); overflow-wrap: anywhere; }
+.school-logo { display: block; width: 44px; height: 44px; border-radius: 4px; margin-bottom: 8px; }
