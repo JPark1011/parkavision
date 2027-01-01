@@ -20,7 +20,9 @@
         <a class="brand" href="index.html">Justin Park</a>
         <div class="nav-right">
           <ul class="nav-links">
+            <li><a href="#experience">Experience</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -60,12 +62,14 @@
       <div class="wrap">
         <div class="hero-grid">
           <div>
+            <p class="status rise" style="--i:0"><span class="dot" aria-hidden="true"></span>Available now · Seeking full-time work in NYC</p>
             <p class="kicker rise" style="--i:0">Civil engineer · Traffic and ITS</p>
             <h1 class="rise" style="--i:1">I make streets and transit move better with data.</h1>
-            <p class="lede rise" style="--i:2">I'm Justin Park, a Carnegie Mellon civil engineering graduate (December 2026) focused on traffic engineering and intelligent transportation systems. I analyze intersections, model transit reliability and build small control systems, and I'm looking for a full-time role in the New York area.</p>
+            <p class="lede rise" style="--i:2">I'm Justin Park, a Carnegie Mellon civil engineering graduate (December 2026) focused on traffic engineering and intelligent transportation systems. I analyze intersections, model transit reliability and build small control systems. I just graduated and I'm looking for a full-time role in the New York area, available to start right away.</p>
             <div class="cta rise" style="--i:3">
               <a class="btn primary" href="#projects">See my projects</a>
               <a class="btn ghost" href="#contact">Get in touch</a>
+              <a class="btn ghost" href="Justin_Park_Resume.pdf" target="_blank" rel="noopener">Resume</a>
             </div>
           </div>
           <div class="portrait-wrap rise" style="--i:2">
@@ -75,11 +79,43 @@
           </div>
         </div>
         <dl class="facts rise" style="--i:4">
+          <div><dt>Status</dt><dd>Available now for full-time roles</dd></div>
           <div><dt>Degree</dt><dd><img class="school-logo" src="cmu-logo.png" alt="Carnegie Mellon University" width="44" height="44" onerror="this.remove()">B.S. Civil Engineering, Carnegie Mellon</dd></div>
           <div><dt>Experience</dt><dd>Traffic Engineering Intern, WSP (New York)</dd></div>
           <div><dt>Licensure</dt><dd>FE exam scheduled for February 2027</dd></div>
-          <div><dt>Target</dt><dd>Traffic, ITS and transportation planning, NYC area</dd></div>
+          <div><dt>Looking for</dt><dd>Traffic, ITS and transportation planning, NYC area</dd></div>
         </dl>
+      </div>
+    </section>
+    <div class="lane reveal" aria-hidden="true"></div>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="wrap">
+        <h2 class="reveal">Experience</h2>
+        <article class="job reveal">
+          <div class="job-head">
+            <img class="org-logo-lg" src="wsp-logo.png" alt="WSP" onerror="this.remove()">
+            <div>
+              <h3>Traffic Engineering Intern</h3>
+              <p class="job-meta">WSP · New York City · Jan 2025 to Aug 2026</p>
+            </div>
+          </div>
+          <p class="pcard-line">Prepared traffic models and data for a large energy infrastructure project, and supported traffic studies for major NYSDOT projects.</p>
+          <div class="pstats">
+            <div class="pstat"><span class="pstat-num">90 mi</span><span class="pstat-label">of underground and submarine transmission line on the Propel NY Energy project I supported (public figure from WSP's project page)</span></div>
+          </div>
+          <h4 class="job-h">What I did</h4>
+          <ul class="job-list">
+            <li><strong>Propel NY Energy:</strong> prepared Synchro files and the data used to calibrate them, then analyzed traffic patterns to predict how construction along miles of roadway would affect the surrounding streets.</li>
+            <li>Reduced turning movement count (TMC) and automatic traffic recorder (ATR) data into model inputs, balanced volumes, and built level of service (LOS) results templates and traffic flow maps.</li>
+            <li>Built and calibrated Synchro models for corridor and network analyses under existing and future conditions.</li>
+            <li>Analyzed traffic video and field data to find queue lengths, spillback and unmet demand for NYSDOT projects.</li>
+          </ul>
+          <h4 class="job-h">What I learned</h4>
+          <p>The basics of traffic engineering, what large projects look like at each stage, and how many different things go into the process.</p>
+          <p class="pcard-note">Client and project confidential details are left out on purpose. Only information on WSP's public project page is used.</p>
+        </article>
       </div>
     </section>
     <div class="lane reveal" aria-hidden="true"></div>
@@ -141,20 +177,6 @@
           <button class="pcard-open" type="button" data-open="m-arduino">More details</button>
         </article>
 
-        <!-- ===== WSP (no popup) ===== -->
-        <article class="pcard reveal">
-          <div class="pcard-head">
-            <img class="org-logo" src="wsp-logo.png" alt="WSP" height="28" onerror="this.remove()">
-            <h3>Traffic engineering internship</h3>
-            <span class="pcard-tag">WSP, New York City</span>
-          </div>
-          <p class="pcard-line">Supporting traffic studies for projects in New York City.</p>
-          <dl class="pcard-facts">
-            <div><dt>What I do</dt><dd>Reduce turning movement count (TMC) and automatic traffic recorder (ATR) data, run level of service (LOS) analyses in Synchro, collect field data and prepare plans in AutoCAD and AutoTurn.</dd></div>
-            <div><dt>What I learned</dt><dd>The basics of traffic engineering, what large projects look like at each stage, and how many different things go into the process.</dd></div>
-          </dl>
-          <p class="pcard-note">Client names, project names and confidential details are left out on purpose.</p>
-        </article>
       </div>
     </section>
 
@@ -179,6 +201,17 @@
       </ul>
 
       <h4>Results (compared with doing nothing)</h4>
+      <div class="bars" aria-label="Before and after comparison">
+        <div class="bar-row"><span class="bar-name">Residents within a half-mile walk</span>
+          <span class="bar-pair"><span class="bar-line"><span class="bar-fill mute" style="--w:6.1%"></span><b>38</b></span><span class="bar-line"><span class="bar-fill" style="--w:100%"></span><b>625</b></span></span></div>
+        <div class="bar-row"><span class="bar-name">Step-free route from Morningside (ft)</span>
+          <span class="bar-pair"><span class="bar-line"><span class="bar-fill mute" style="--w:100%"></span><b>5,364</b></span><span class="bar-line"><span class="bar-fill" style="--w:21.6%"></span><b>1,160</b></span></span></div>
+        <div class="bar-row"><span class="bar-name">Peak arrivals, Baker St entrance</span>
+          <span class="bar-pair"><span class="bar-line"><span class="bar-fill mute" style="--w:100%"></span><b>354</b></span><span class="bar-line"><span class="bar-fill" style="--w:81.9%"></span><b>290</b></span></span></div>
+        <div class="bar-row"><span class="bar-name">Ramp embodied carbon (t CO&#8322;)</span>
+          <span class="bar-pair"><span class="bar-line"><span class="bar-fill mute" style="--w:100%"></span><b>52.7</b></span><span class="bar-line"><span class="bar-fill" style="--w:89.6%"></span><b>47.2</b></span></span></div>
+        <p class="bar-key"><span class="key mute"></span>Baseline (no-build) <span class="key"></span>Design</p>
+      </div>
       <table class="pmodal-table">
         <tr><th>Metric</th><th>No-build</th><th>Design</th></tr>
         <tr><td>Residents within a half-mile walk</td><td>38</td><td>625</td></tr>
@@ -228,6 +261,13 @@
       <p>A rider takes the 61C from Squirrel Hill to Oakland, then transfers to the 28X Airport Flyer. We compared three policies: schedule only, real-time info at departure, and continuous re-checking.</p>
 
       <h4>What the real data shows</h4>
+      <div class="bars" aria-label="On-time performance">
+        <div class="bar-row"><span class="bar-name">PRT on-time standard</span><span class="bar-pair"><span class="bar-line"><span class="bar-fill mute" style="--w:75%"></span><b>75%</b></span></span></div>
+        <div class="bar-row"><span class="bar-name">System-wide, Jun 2025 to May 2026</span><span class="bar-pair"><span class="bar-line"><span class="bar-fill" style="--w:63.3%"></span><b>63.3%</b></span></span></div>
+        <div class="bar-row"><span class="bar-name">28X Airport Flyer</span><span class="bar-pair"><span class="bar-line"><span class="bar-fill" style="--w:55.6%"></span><b>55.6%</b></span></span></div>
+        <div class="bar-row"><span class="bar-name">61C (lowest of 94 routes)</span><span class="bar-pair"><span class="bar-line"><span class="bar-fill warn" style="--w:40.7%"></span><b>40.7%</b></span></span></div>
+        <p class="bar-key">Share of trips on time (real data)</p>
+      </div>
       <ul>
         <li>Pittsburgh Regional Transit buses were below the 75% on-time standard for 23 straight months (63.3% on time system-wide, June 2025 to May 2026).</li>
         <li>The 61C was the least reliable of 94 routes at 40.7% on time. The 28X was at 55.6%.</li>
@@ -278,6 +318,50 @@
 
     </dialog>
 
+    <div class="lane reveal" aria-hidden="true"></div>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="wrap">
+        <h2 class="reveal">Education</h2>
+        <article class="job reveal">
+          <div class="job-head">
+            <img class="org-logo-lg school" src="cmu-logo.png" alt="Carnegie Mellon University" onerror="this.remove()">
+            <div>
+              <h3>B.S. Civil Engineering</h3>
+              <p class="job-meta">Carnegie Mellon University · Pittsburgh, PA · Aug 2021 to Dec 2026</p>
+            </div>
+          </div>
+          <div class="courses">
+            <div>
+              <h4 class="job-h">Transportation</h4>
+              <ul class="job-list">
+                <li>Introduction to Transportation Systems Analysis</li>
+                <li>Smart Cities: Growth and Intelligent Transportation Systems</li>
+                <li>CEE Design (senior capstone)</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="job-h">Data, sensing and computing</h4>
+              <ul class="job-list">
+                <li>Computation and Data Science for Civil and Environmental Engineering</li>
+                <li>Advanced Computing and Problem Solving in Civil and Environmental Engineering</li>
+                <li>Sensing and Data Acquisition for Engineering Systems</li>
+                <li>Experimental and Sensing Systems Design and Computation for Infrastructure Systems</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="job-h">Projects and management</h4>
+              <ul class="job-list">
+                <li>Project Management for Engineering and Construction</li>
+                <li>CEE Projects: Integrating the Built, Natural and Information Environments</li>
+                <li>CEE Infrastructure Systems in Action</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
     <div class="lane reveal" aria-hidden="true"></div>
 
     <!-- SKILLS -->
