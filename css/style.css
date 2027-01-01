@@ -419,3 +419,6 @@ body:has(dialog[open]) { overflow: hidden; }
 
 /* Smooth fade when switching between Work and Play (Chrome, Edge, Safari) */
 @view-transition { navigation: auto; }
+
+.org-logo { height: 28px; width: auto; display: block; }
+.contact-row a { color: var(--accent, #0b5ea8); overflow-wrap: anywhere; }
