@@ -426,15 +426,17 @@ body:has(dialog[open]) { overflow: hidden; }
 .contact-row a { color: var(--accent, #0b5ea8); overflow-wrap: anywhere; }
 .school-logo { display: block; width: 44px; height: 44px; border-radius: 4px; margin-bottom: 8px; }
 
-/* ---------- Availability pill ---------- */
-.status {
-  display: inline-flex; align-items: center; gap: 9px; margin-bottom: 14px;
-  padding: 7px 14px; border-radius: 999px; font-size: 14px; font-weight: 600;
-  background: #e6f6ea; color: #14612b; border: 1px solid #b8e2c3;
+/* ---------- Open-to-work badge on the photo ---------- */
+.portrait-frame { position: relative; }
+.portrait-frame .portrait { display: block; }
+.open-badge {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 10px; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+  color: #fff; background: rgba(18,110,50,.92); border-radius: 0 0 12px 12px;
 }
-.status .dot { width: 9px; height: 9px; border-radius: 50%; background: #1f9d45; box-shadow: 0 0 0 0 rgba(31,157,69,.5); animation: pulse 2s infinite; }
-@keyframes pulse { 70% { box-shadow: 0 0 0 9px rgba(31,157,69,0); } 100% { box-shadow: 0 0 0 0 rgba(31,157,69,0); } }
-.hero .kicker { margin-top: 0; }
+.open-badge .dot { width: 8px; height: 8px; border-radius: 50%; background: #9df0b3; animation: pulse 2s infinite; }
+@keyframes pulse { 70% { box-shadow: 0 0 0 8px rgba(157,240,179,0); } 0% { box-shadow: 0 0 0 0 rgba(157,240,179,.6); } 100% { box-shadow: 0 0 0 0 rgba(157,240,179,0); } }
 
 /* ---------- Experience and education ---------- */
 .job { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 26px 28px; margin-top: 18px; }
@@ -463,5 +465,5 @@ dialog[open] .bar-fill { width: calc(var(--w) * .8); }
 .bar-key { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .bar-key .key { width: 12px; height: 12px; border-radius: 2px; background: var(--accent); display: inline-block; }
 .bar-key .key.mute { background: #b4bfcb; }
-@media (prefers-reduced-motion: reduce) { .status .dot { animation: none; } .bar-fill { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .open-badge .dot { animation: none; } .bar-fill { transition: none; } }
 @media (max-width: 640px) { .job { padding: 20px 18px; } }
