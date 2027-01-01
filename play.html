@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Justin Park | Play</title>
+  <title>Parkavision | Play</title>
   <meta name="description" content="Justin Park's fun side: relatable content, restaurant rankings and Timberwolves takes.">
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -17,7 +18,7 @@
   <header class="topbar">
     <div class="wrap">
       <nav class="nav" aria-label="Main">
-        <a class="brand" href="play.html">Justin Park</a>
+        <a class="brand" href="play.html">Parkavision</a>
         <div class="nav-right">
           <ul class="nav-links">
             <li><a href="#content">Content</a></li>
@@ -31,35 +32,56 @@
         </div>
       </nav>
     </div>
+    <div class="road" aria-hidden="true">
+      <div class="road-line"></div>
+      <div class="road-trail"></div>
+      <div class="road-stop"></div>
+      <div class="bus">
+        <svg viewBox="0 0 108 52" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="4" width="102" height="36" rx="8" fill="#ffb612"/>
+          <rect x="2" y="29" width="102" height="6" fill="#0c2340"/>
+          <rect x="10" y="10" width="13" height="12" rx="2" fill="#bfe3f5"/>
+          <rect x="27" y="10" width="13" height="12" rx="2" fill="#bfe3f5"/>
+          <rect x="44" y="10" width="13" height="12" rx="2" fill="#bfe3f5"/>
+          <rect x="61" y="8" width="12" height="26" rx="2" fill="#8fc7e8"/>
+          <rect x="78" y="10" width="13" height="12" rx="2" fill="#bfe3f5"/>
+          <path d="M94 10h6a3 3 0 0 1 3 3v9H94z" fill="#bfe3f5"/>
+          <circle cx="102" cy="34" r="2.5" fill="#fff6c2"/>
+          <g class="wheel" data-wheel><circle cx="26" cy="42" r="8" fill="#161b22" stroke="#c7d0db" stroke-width="1.6"/><circle cx="26" cy="42" r="3.2" fill="#9aa4b2"/><path d="M26 35v14M19 42h14" stroke="#9aa4b2" stroke-width="1.4"/></g>
+          <g class="wheel" data-wheel><circle cx="82" cy="42" r="8" fill="#161b22" stroke="#c7d0db" stroke-width="1.6"/><circle cx="82" cy="42" r="3.2" fill="#9aa4b2"/><path d="M82 35v14M75 42h14" stroke="#9aa4b2" stroke-width="1.4"/></g>
+        </svg>
+      </div>
+    </div>
   </header>
 
   <main>
     <section class="hero">
       <div class="wrap">
-        <p class="kicker">The fun side</p>
-        <h1>Off the clock.</h1>
-        <p class="lede">Relatable videos, a ranked list of places worth eating, and a lot of opinions about the Timberwolves. The serious stuff lives on the <a href="index.html">Work</a> side.</p>
+        <p class="kicker rise" style="--i:0">The fun side</p>
+        <h1 class="rise" style="--i:1">Off the clock.</h1>
+        <p class="lede rise" style="--i:2">Relatable videos, a ranked list of places worth eating, and a lot of opinions about the Timberwolves. The serious stuff lives on the <a href="index.html">Work</a> side.</p>
       </div>
     </section>
-    <div class="lane" aria-hidden="true"></div>
+    <div class="lane reveal" aria-hidden="true"></div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>PARKAVISION · CONTENT · FOOD · WOLVES ·</span><span>PARKAVISION · CONTENT · FOOD · WOLVES ·</span><span>PARKAVISION · CONTENT · FOOD · WOLVES ·</span><span>PARKAVISION · CONTENT · FOOD · WOLVES ·</span></div></div>
 
     <!-- CONTENT: edit the link in each card's button. Replace "#" with your real URL. -->
     <section class="section" id="content">
       <div class="wrap">
-        <h2>Content</h2>
+        <h2 class="reveal">Content</h2>
         <p class="sub">Short, relatable humor on TikTok and Instagram, and longer vlogs on YouTube.</p>
         <div class="play-cards">
-          <div class="play-card">
+          <div class="play-card reveal">
             <h3>TikTok</h3>
             <p>Quick, relatable comedy. <span class="todo">Add: one line about your best-known video</span></p>
             <a class="btn primary" href="https://www.tiktok.com/@parkavision">@parkavision</a>
           </div>
-          <div class="play-card">
+          <div class="play-card reveal">
             <h3>Instagram</h3>
             <p>Reels and the same energy. <span class="todo">Add: your handle</span></p>
             <a class="btn primary" href="#">Open Instagram</a>
           </div>
-          <div class="play-card">
+          <div class="play-card reveal">
             <h3>YouTube</h3>
             <p>Longer vlogs. <span class="todo">Add: channel name and a featured vlog</span></p>
             <a class="btn primary" href="#">Watch vlogs</a>
@@ -71,9 +93,9 @@
     <!-- FOOD: the list and map are built from data/food.js by js/main.js -->
     <section class="section alt" id="food">
       <div class="wrap">
-        <h2>Food rankings</h2>
+        <h2 class="reveal">Food rankings</h2>
         <p class="sub">My ranked list of places worth the trip. Click a row to find it on the map. These are sample entries until you add yours in <code>data/food.js</code>.</p>
-        <div class="food-layout">
+        <div class="food-layout reveal">
           <ol id="food-list" aria-label="Ranked restaurants"></ol>
           <div id="map" role="region" aria-label="Map of ranked restaurants"></div>
         </div>
@@ -83,16 +105,16 @@
     <!-- WOLVES -->
     <section class="section" id="wolves">
       <div class="wrap">
-        <h2>Timberwolves</h2>
+        <h2 class="reveal">Timberwolves</h2>
         <p class="sub">Favorite team, favorite player.</p>
-        <div class="wolves-banner">
+        <div class="wolves-banner reveal">
           <h3>Ant Edwards fan club, population: me</h3>
           <p><span class="todo">Add: why Ant is your favorite player, in your own words</span></p>
         </div>
         <div class="wolves-grid">
-          <div class="play-card"><h3>My takes</h3><p><span class="todo">Add: 2-3 hot takes about the team</span></p></div>
-          <div class="play-card"><h3>Favorite Ant moments</h3><p><span class="todo">Add: your top 3 games or plays, with a link to each highlight</span></p></div>
-          <div class="play-card"><h3>This season</h3><p><span class="todo">Add: record, your prediction, or a live standings widget later</span></p></div>
+          <div class="play-card reveal"><h3>My takes</h3><p><span class="todo">Add: 2-3 hot takes about the team</span></p></div>
+          <div class="play-card reveal"><h3>Favorite Ant moments</h3><p><span class="todo">Add: your top 3 games or plays, with a link to each highlight</span></p></div>
+          <div class="play-card reveal"><h3>This season</h3><p><span class="todo">Add: record, your prediction, or a live standings widget later</span></p></div>
         </div>
       </div>
     </section>
@@ -106,5 +128,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
   <script src="data/food.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/motion.js"></script>
 </body>
 </html>

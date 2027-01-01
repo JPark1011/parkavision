@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Justin Park | Traffic and ITS engineer</title>
   <meta name="description" content="Justin Park, civil engineering graduate from Carnegie Mellon focused on traffic engineering and intelligent transportation systems.">
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -12,7 +13,7 @@
 </head>
 <body class="work">
 
-  <!-- TOP BAR: links on the left, Work/Play switch on the right -->
+  <!-- TOP BAR: links on the left, Work/Play switch on the right. The road with the bus sits underneath. -->
   <header class="topbar">
     <div class="wrap">
       <nav class="nav" aria-label="Main">
@@ -31,6 +32,26 @@
         </div>
       </nav>
     </div>
+    <div class="road" aria-hidden="true">
+      <div class="road-line"></div>
+      <div class="road-trail"></div>
+      <div class="road-stop"></div>
+      <div class="bus">
+        <svg viewBox="0 0 108 52" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="4" width="102" height="36" rx="8" fill="#ffb612"/>
+          <rect x="2" y="29" width="102" height="6" fill="#0c2340"/>
+          <rect x="10" y="10" width="13" height="12" rx="2" fill="#bfe3f5"/>
+          <rect x="27" y="10" width="13" height="12" rx="2" fill="#bfe3f5"/>
+          <rect x="44" y="10" width="13" height="12" rx="2" fill="#bfe3f5"/>
+          <rect x="61" y="8" width="12" height="26" rx="2" fill="#8fc7e8"/>
+          <rect x="78" y="10" width="13" height="12" rx="2" fill="#bfe3f5"/>
+          <path d="M94 10h6a3 3 0 0 1 3 3v9H94z" fill="#bfe3f5"/>
+          <circle cx="102" cy="34" r="2.5" fill="#fff6c2"/>
+          <g class="wheel" data-wheel><circle cx="26" cy="42" r="8" fill="#161b22" stroke="#c7d0db" stroke-width="1.6"/><circle cx="26" cy="42" r="3.2" fill="#9aa4b2"/><path d="M26 35v14M19 42h14" stroke="#9aa4b2" stroke-width="1.4"/></g>
+          <g class="wheel" data-wheel><circle cx="82" cy="42" r="8" fill="#161b22" stroke="#c7d0db" stroke-width="1.6"/><circle cx="82" cy="42" r="3.2" fill="#9aa4b2"/><path d="M82 35v14M75 42h14" stroke="#9aa4b2" stroke-width="1.4"/></g>
+        </svg>
+      </div>
+    </div>
   </header>
 
   <main>
@@ -38,18 +59,22 @@
     <section class="hero">
       <div class="wrap">
         <div class="hero-grid">
-        <div>
-        <p class="kicker">Civil engineer · Traffic and ITS</p>
-        <h1>I make streets and transit move better with data.</h1>
-        <p class="lede">Hi, I'm Justin Park, a Carnegie Mellon civil engineering graduate (December 2026) focused on traffic engineering and intelligent transportation systems. I want to use technology to make cities smarter, safer, and more reliable, and I'm looking for a full-time role in the New York area.</p>
-        <div class="cta">
-          <a class="btn primary" href="#projects">See my projects</a>
-          <a class="btn ghost" href="#contact">Get in touch</a>
-        </div>
-        </div>
-        <img class="portrait" src="jp%20pic.jpg" alt="Justin Park" width="260" height="325"
+          <div>
+            <p class="kicker rise" style="--i:0">Civil engineer · Traffic and ITS</p>
+            <h1 class="rise" style="--i:1">I make streets and transit move better with data.</h1>
+            <p class="lede rise" style="--i:2">I'm Justin Park, a Carnegie Mellon civil engineering graduate (December 2026) focused on traffic engineering and intelligent transportation systems. I analyze intersections, model transit reliability and build small control systems, and I'm looking for a full-time role in the New York area.</p>
+            <div class="cta rise" style="--i:3">
+              <a class="btn primary" href="#projects">See my projects</a>
+              <a class="btn ghost" href="#contact">Get in touch</a>
+            </div>
           </div>
-        <dl class="facts">
+          <div class="portrait-wrap rise" style="--i:2">
+            <!-- Your photo: change the src to match your file name. If the file is missing, initials show instead. -->
+            <img class="portrait" src="jp%20pic.jpg" alt="Justin Park" width="260" height="325"
+                 onerror="this.outerHTML='<div class=&quot;portrait portrait-fallback&quot; aria-label=&quot;Justin Park&quot;>JP</div>'">
+          </div>
+        </div>
+        <dl class="facts rise" style="--i:4">
           <div><dt>Degree</dt><dd>B.S. Civil Engineering, Carnegie Mellon</dd></div>
           <div><dt>Experience</dt><dd>Traffic Engineering Intern, WSP (New York)</dd></div>
           <div><dt>Licensure</dt><dd>FE exam scheduled for February 2027</dd></div>
@@ -57,44 +82,53 @@
         </dl>
       </div>
     </section>
-    <div class="lane" aria-hidden="true"></div>
+    <div class="lane reveal" aria-hidden="true"></div>
 
-   <!-- PROJECTS: each card opens a popup (dialog) with more detail. -->
+    <!-- PROJECTS: each card opens a popup (dialog) with more detail. -->
     <section class="section" id="projects">
       <div class="wrap">
         <h2>Projects</h2>
         <p class="sub">Each card has the short version. Click "More details" for the full story.</p>
- 
+
         <!-- ===== Capstone ===== -->
-        <article class="pcard">
+        <article class="pcard reveal">
           <div class="pcard-head">
             <h3>Multimodal zoo entrance</h3>
             <span class="pcard-tag">Capstone, CMU 12-401</span>
           </div>
           <p class="pcard-line">Redesigning the Pittsburgh Zoo &amp; Aquarium entrance so people can arrive by bus, bike or on foot, not just by car.</p>
+          <div class="pstats">
+            <div class="pstat"><span class="pstat-num"><span class="count" data-to="625">625</span></span><span class="pstat-label">residents within a half-mile walk of the gate, up from 38</span></div>
+            <div class="pstat"><span class="pstat-num"><span class="count" data-to="78" data-prefix="&minus;" data-suffix="%">&minus;78%</span></span><span class="pstat-label">step-free route from Morningside (5,364 ft to 1,160 ft)</span></div>
+            <div class="pstat"><span class="pstat-num"><span class="count" data-to="3.03" data-dec="2" data-prefix="$" data-suffix="M">$3.03M</span></span><span class="pstat-label">30-year life-cycle cost of the design, which I worked out</span></div>
+          </div>
           <dl class="pcard-facts">
             <div><dt>My contribution</dt><dd>Calculated the monetary and environmental costs and helped produce the drawing plans.</dd></div>
             <div><dt>What I learned</dt><dd>Transportation is always give and take. Moving cars off the main entrance helps, but it pushes about 190 to 270 trips a day onto a residential street, so the people who live there need a say.</dd></div>
           </dl>
           <button class="pcard-open" type="button" data-open="m-capstone">More details</button>
         </article>
- 
+
         <!-- ===== Smart Cities ===== -->
-        <article class="pcard">
+        <article class="pcard reveal">
           <div class="pcard-head">
             <h3>Reliability-aware bus transfers</h3>
             <span class="pcard-tag">Smart Cities course project</span>
           </div>
           <p class="pcard-line">A simulation of whether live bus info helps riders decide when to wait, transfer or hail a ride, on a Pittsburgh airport trip.</p>
+          <div class="pstats">
+            <div class="pstat"><span class="pstat-num"><span class="count" data-to="40.7" data-dec="1" data-suffix="%">40.7%</span></span><span class="pstat-label">weekday on-time rate of the 61C, the lowest of 94 PRT routes (real data)</span></div>
+            <div class="pstat"><span class="pstat-num"><span class="count" data-to="35" data-prefix="&minus;" data-suffix="%">&minus;35%</span></span><span class="pstat-label">ride-hail spending if the buses met the on-time standard (simulated)</span></div>
+          </div>
           <dl class="pcard-facts">
             <div><dt>My contribution</dt><dd>Mostly the engineering side (data, routing and simulation), with some overlap on policy.</dd></div>
             <div><dt>What I learned</dt><dd>Better alerts help, but the most effective fix for late buses is preventing the delays in the first place. In our model, buses meeting the on-time standard cut ride-hail spending about 35%.</dd></div>
           </dl>
           <button class="pcard-open" type="button" data-open="m-smartcities">More details</button>
         </article>
- 
+
         <!-- ===== Arduino ===== -->
-        <article class="pcard">
+        <article class="pcard reveal">
           <div class="pcard-head">
             <h3>Automated traffic control</h3>
             <span class="pcard-tag">Course project</span>
@@ -106,9 +140,9 @@
           </dl>
           <button class="pcard-open" type="button" data-open="m-arduino">More details</button>
         </article>
- 
+
         <!-- ===== WSP (no popup) ===== -->
-        <article class="pcard">
+        <article class="pcard reveal">
           <div class="pcard-head">
             <h3>Traffic engineering internship</h3>
             <span class="pcard-tag">WSP, New York City</span>
@@ -122,16 +156,19 @@
         </article>
       </div>
     </section>
- 
+
     <!-- ===== Popups. Each id matches a data-open above. ===== -->
     <dialog class="pmodal" id="m-capstone" aria-labelledby="m-capstone-t">
       <button class="pmodal-x" type="button" data-close aria-label="Close">&times;</button>
       <h3 id="m-capstone-t">Multimodal zoo entrance</h3>
       <p class="pmodal-meta">Capstone design project, CMU 12-401, Fall 2026 · Preliminary design report</p>
- 
+
+      <h4>Outcome</h4>
+      <p>A design that raises the residents who can walk to the zoo gate from 38 to 625 and cuts the step-free route from Morningside by 78%, for a 30-year life-cycle cost of $3.03M, without adding lanes to PA 8.</p>
+
       <h4>The problem</h4>
       <p>The Pittsburgh Zoo &amp; Aquarium entrance is built around arriving by car. About 3,121 residents live within half a mile of the gate in a straight line, but only 38 can walk there. Bus riders and cyclists have no continuous, separated route to the gate.</p>
- 
+
       <h4>The design</h4>
       <ul>
         <li>A step-free switchback ramp from Morningside, about 1,160 ft long at roughly a 1:15 slope (ADA compliant)</li>
@@ -139,7 +176,7 @@
         <li>A new PRT Route 75 bus stop and a POGOH bikeshare station</li>
         <li>A second vehicle entrance on Villanova Rd, coordinated with the parking team</li>
       </ul>
- 
+
       <h4>Results (compared with doing nothing)</h4>
       <table class="pmodal-table">
         <tr><th>Metric</th><th>No-build</th><th>Design</th></tr>
@@ -149,20 +186,23 @@
         <tr><td>Peak-hour arrivals, Baker St entrance</td><td>354 vehicles</td><td>290 vehicles (&minus;18%)</td></tr>
       </table>
       <p class="pmodal-small">Access figures measure potential access, not predicted mode shift. PA 8 stays at a volume-to-capacity ratio of 0.79 or less in the 2036 scenarios, with no added through lanes.</p>
- 
+
       <h4>My part</h4>
       <ul>
         <li><strong>Life-cycle cost:</strong> $2.39M capital cost and a $3.03M net present value over 30 years (3% discount rate), measured against a no-build baseline.</li>
         <li><strong>Environmental cost:</strong> ramp embodied carbon fell from 52.7 to 47.2 t CO&#8322; (&minus;10.4%) by specifying concrete with 50% slag cement.</li>
         <li>Helped create the drawing plans.</li>
       </ul>
- 
+
       <h4>The trade-off</h4>
       <p>Diverting cars to Villanova Rd cuts peak arrivals at the main entrance by 18%, but shifts roughly 190 to 270 daily trips onto that street. Residents there still need to be part of the conversation.</p>
- 
+
       <h4>Methods</h4>
       <p>Weighted multi-criteria comparison of three alternatives against a no-build case, the Envision v3 sustainability framework, a climate hazard assessment, and a review of eight bike intersections in four cities.</p>
- 
+
+      <h4>What didn't go to plan</h4>
+      <p>Our first estimate was that lower-carbon concrete would cut the ramp's embodied carbon by 15 to 29%. When we ran the real calculation, it came to 10.4%, because the galvanized railing makes up 37% of the ramp's carbon and uses the same industry-average figure either way, which limits the reduction. We reported the lower number and planned a wider analysis. The ramp also cost more than first assumed once it was priced ($0.25M allowance became $0.64M), but coordinating scope with the other teams still brought total capital cost 34% below the first estimate.</p>
+
       <h4>Future work</h4>
       <ul>
         <li>Geotechnical study to confirm the ramp slope is stable</li>
@@ -171,24 +211,27 @@
         <li>Community outreach and confirmation of which agencies maintain each asset</li>
       </ul>
     </dialog>
- 
+
     <dialog class="pmodal" id="m-smartcities" aria-labelledby="m-smartcities-t">
       <button class="pmodal-x" type="button" data-close aria-label="Close">&times;</button>
       <h3 id="m-smartcities-t">Reliability-aware bus transfers</h3>
       <p class="pmodal-meta">Smart Cities course project, CMU, Fall 2026</p>
- 
+
+      <h4>Outcome</h4>
+      <p>In our simulation, live bus info cut missed airport deadlines from about 5% to under 1%, but the bigger lever was reliability itself: if the two buses met PRT's on-time standard, simulated ride-hail spending fell about 35%.</p>
+
       <h4>The question</h4>
       <p>Trip planners pick a route when you leave, but delays can break a transfer once you are underway. Compared with schedule-only and departure-time information, can continuously re-checking real-time data reduce missed deadlines and waiting, and at what ride-hail cost?</p>
- 
+
       <h4>Case study</h4>
       <p>A rider takes the 61C from Squirrel Hill to Oakland, then transfers to the 28X Airport Flyer. We compared three policies: schedule only, real-time info at departure, and continuous re-checking.</p>
- 
+
       <h4>What the real data shows</h4>
       <ul>
         <li>Pittsburgh Regional Transit buses were below the 75% on-time standard for 23 straight months (63.3% on time system-wide, June 2025 to May 2026).</li>
         <li>The 61C was the least reliable of 94 routes at 40.7% on time. The 28X was at 55.6%.</li>
       </ul>
- 
+
       <h4>What the simulation shows</h4>
       <p class="pmodal-small"><strong>Everything in this list is simulated.</strong> Detailed real-world data wasn't available to us, so we modeled 200,000 trips per scenario using PRT's real schedule and on-time rates plus stated assumptions about delays, fares and rider patience.</p>
       <ul>
@@ -196,17 +239,20 @@
         <li>The tighter the transfer, the more live info matters.</li>
         <li>If the 61C and 28X met the 75% on-time standard, simulated ride-hail spending would fall about 35%.</li>
       </ul>
- 
+
       <h4>Policy angle</h4>
       <ul>
         <li>Recommend a change only when the chance of making the trip is high enough and the expected saving is worth it, and always show a backup.</li>
         <li>Pair app alerts with stop displays and text options for riders without smartphones.</li>
         <li>Fall back to the schedule when the data feed is stale or down.</li>
       </ul>
- 
+
+      <h4>What didn't go to plan</h4>
+      <p>Continuous re-checking turned out not to beat checking once at departure: it missed slightly more deadlines (0.8% vs 0.3%) in our model. The answer also depended heavily on how patient the rider is, so we reported a range of rider types instead of one number.</p>
+
       <h4>My part</h4>
       <p>Mostly the engineering side: data, routing and simulation, with some overlap on the policy work.</p>
- 
+
       <h4>Future work</h4>
       <ul>
         <li>Capture live GTFS-Realtime data and measure how accurate the predictions are</li>
@@ -214,34 +260,35 @@
         <li>Extend the analysis to the full 61A to 61D corridor</li>
       </ul>
     </dialog>
- 
+
     <dialog class="pmodal" id="m-arduino" aria-labelledby="m-arduino-t">
       <button class="pmodal-x" type="button" data-close aria-label="Close">&times;</button>
       <h3 id="m-arduino-t">Automated traffic control</h3>
       <p class="pmodal-meta">Course project</p>
- 
+
       <h4>What it was</h4>
       <p>A sensor-based traffic signal controller built with circuits and an Arduino, aimed at improving traffic flow and cutting the emissions from idling.</p>
- 
+
       <h4>My part</h4>
       <p>Worked on the circuits and Arduino setup.</p>
- 
+
       <h4>What I took from it</h4>
       <p>An adaptive signal responds to the traffic that is actually there, so it beats a fixed timing pattern. This was the project that first got me interested in transportation.</p>
- 
+
       <div class="fig"><span class="todo">Add: a photo or short video of the prototype</span></div>
     </dialog>
-    <div class="lane" aria-hidden="true"></div>
+
+    <div class="lane reveal" aria-hidden="true"></div>
 
     <!-- SKILLS -->
     <section class="section" id="skills">
       <div class="wrap">
-        <h2>Skills</h2>
-        <p class="sub">Tools I use for traffic analysis, design and data work.</p>
+        <h2 class="reveal">Skills</h2>
+        <p class="sub reveal">Tools I use for traffic analysis, design and data work.</p>
         <div class="skills">
-          <div class="card"><h3>Traffic analysis</h3><ul class="chips"><li>Synchro</li><li>LOS analysis</li><li>TMC data reduction</li><li>ATR data</li><li>Field data collection</li></ul></div>
-          <div class="card"><h3>Design</h3><ul class="chips"><li>AutoCAD</li><li>AutoTurn</li></ul></div>
-          <div class="card"><h3>Data and code</h3><ul class="chips"><li>Python</li><li>ArcGIS</li><li>Arduino</li></ul></div>
+          <div class="card reveal"><h3>Traffic analysis</h3><ul class="chips"><li>Synchro</li><li>LOS analysis</li><li>TMC data reduction</li><li>ATR data</li><li>Field data collection</li></ul></div>
+          <div class="card reveal"><h3>Design</h3><ul class="chips"><li>AutoCAD</li><li>AutoTurn</li></ul></div>
+          <div class="card reveal"><h3>Data and code</h3><ul class="chips"><li>Python</li><li>ArcGIS</li><li>Arduino</li></ul></div>
         </div>
       </div>
     </section>
@@ -249,15 +296,15 @@
     <!-- ABOUT -->
     <section class="section alt" id="about">
       <div class="wrap">
-        <h2>About</h2>
+        <h2 class="reveal">About</h2>
         <div class="two" style="margin-top:20px">
-          <div>
+          <div class="reveal">
             <p>I'm a civil engineering student at Carnegie Mellon with a focus on traffic engineering. I got into the field because small changes to signals, lanes and transit service can improve a lot of people's days.</p>
             <p>I want to work on projects that use data to make travel safer and more reliable, from signal design to smart-city and ITS systems. I'm taking the FE exam in February 2027 and plan to pursue my PE license.</p>
             <p><span class="todo">Add: one personal line, such as why you like traffic engineering</span></p>
             <p>Outside of work I make videos, watch the Timberwolves and rank restaurants. <a href="play.html">See the Play side</a>.</p>
           </div>
-          <div>
+          <div class="reveal" style="--d:120ms">
             <h3 style="font-size:18px;margin-bottom:10px">Leadership</h3>
             <ul>
               <li>Recruitment Chair and Executive Board member, Phi Delta Theta</li>
@@ -271,11 +318,11 @@
     <!-- CONTACT -->
     <section class="section" id="contact">
       <div class="wrap">
-        <h2>Contact</h2>
-        <p class="sub">I'm open to full-time traffic, ITS and transportation roles in the New York area.</p>
-        <div class="contact-row"><span class="label">Email</span><span><span class="todo">Add your email</span></span></div>
-        <div class="contact-row"><span class="label">LinkedIn</span><span><span class="todo">Add your LinkedIn URL</span></span></div>
-        <div class="contact-row"><span class="label">Resume</span><span><span class="todo">Add a link to your resume PDF</span></span></div>
+        <h2 class="reveal">Contact</h2>
+        <p class="sub reveal">I'm open to full-time traffic, ITS and transportation roles in the New York area.</p>
+        <div class="contact-row reveal"><span class="label">Email</span><span><span class="todo">Add your email</span></span></div>
+        <div class="contact-row reveal"><span class="label">LinkedIn</span><span><span class="todo">Add your LinkedIn URL</span></span></div>
+        <div class="contact-row reveal"><span class="label">Resume</span><span><span class="todo">Add a link to your resume PDF</span></span></div>
       </div>
     </section>
   </main>
@@ -283,7 +330,9 @@
   <footer>
     <div class="wrap">Justin Park · Civil engineering, Carnegie Mellon University · Traffic and ITS</div>
   </footer>
-<script>
+
+  <script src="js/motion.js"></script>
+  <script>
     // Open a popup when a "More details" button is clicked.
     document.querySelectorAll('[data-open]').forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -301,6 +350,5 @@
       });
     });
   </script>
-  
 </body>
 </html>

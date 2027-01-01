@@ -24,6 +24,8 @@
   // 3. For each restaurant: add a row to the list and a pin to the map
   spots.forEach(function (spot, i) {
     var li = document.createElement('li');
+    li.className = 'reveal';
+    li.style.setProperty('--d', (i * 70) + 'ms');
     li.innerHTML =
       '<span class="rank">' + (i + 1) + '</span>' +
       '<span><span class="food-name"></span><br><span class="food-meta"></span></span>' +
